@@ -1,0 +1,16 @@
+org_name: nullstone
+name: gcp-slack-notification-channel
+friendly_name: Slack Notification Channel
+description: Creates a Notification channel that targets a Slack channel.
+category: datastore
+subcategory: ""
+provider_types:
+    - gcp
+platform: notification
+subplatform: slack
+type: ""
+appCategories: []
+is_public: true
+tool_name: opentofu
+include: []
+source_url: https://github.com/nullstone-modules/gcp-slack-notification-channel
